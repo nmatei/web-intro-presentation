@@ -6,7 +6,7 @@ Intro Presentation to Web Development for students that want to learn basics of 
 
 Web Intro [Presentation](https://nmatei.github.io/web-intro-presentation/)
 
-- [React Basics](https://nmatei.github.io/web-intro-presentation/react-basics) with AI Prompts
+- [React Basics](https://react-basics.github.io/) with AI Prompts
 
 ### ↔ Navigation
 
