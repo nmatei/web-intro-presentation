@@ -5,7 +5,8 @@ body.impress-supported:before {
   bottom: 5px;
   width: 156px;
   height: 36px;
-  background-image: url("../images/fastrackit-logo-small.png");
+  background-image: url("../images/im-trainer-logo.svg");
+  background-size: auto 36px;
   background-position: bottom 5px left 5px;
   background-repeat: no-repeat;
 }
@@ -14,7 +15,8 @@ body.impress-not-supported {
 }
 
 .slide {
-  background-image: url("../images/fastrackit-logo-small.png");
+  background-image: url("../images/im-trainer-logo.svg");
+  background-size: auto 36px;
   background-position: bottom 5px left 5px;
   background-repeat: no-repeat;
 }

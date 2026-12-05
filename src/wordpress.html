@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=1024" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <title>Wodpress @ FastTrackIT</title>
+    <title>Wodpress @ IM Trainer</title>
 
     <meta name="description" content="continue with js concepts, npm and webpack" />
     <meta name="author" content="Matei Nicolae" />
@@ -20,7 +20,7 @@
       crossorigin="anonymous"
     />
 
-    <link rel="shortcut icon" href="images/favicon.png" />
+    <link rel="shortcut icon" href="images/favicon.ico" />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <style>
       html {
@@ -30,7 +30,7 @@
         min-height: 100%;
         overflow: hidden;
         position: static;
-        background: #d7d7d7 url(images/favicon.png) center 50% no-repeat;
+        background: #d7d7d7 url(images/favicon.ico) center 50% no-repeat;
       }
       body.body-loading > * {
         display: none;
@@ -42,7 +42,7 @@
     <div id="impress">
       <!-- ===================================================================  -->
       <div id="start" class="step slide hide-page" data-x="-2000" data-y="-1500">
-        <h2 class="js"><a href="https://www.fasttrackit.org/" target="_blank">FastTrackIT</a></h2>
+        <h2 class="js"><a href="https://im-trainer.github.io/" target="_blank">IM Trainer</a></h2>
         <p class="align-r">
           <a href="https://nmatei.github.io" target="_blank">https://nmatei.github.io</a>
         </p>
@@ -121,18 +121,18 @@
                   <span class="fa-li"><i class="fa fa-file-code-o"></i></span>hosts
                   <pre data-type="shell" class="fs-22">
 # add this line at the end
-127.0.0.1 fasttrackit.ro
+127.0.0.1 im-trainer.ro
                   </pre>
                 </li>
               </ol>
             </li>
             <li>
-              <span class="fa-li"><i class="fa fa-folder-open"></i></span>C:/Products/<strong>fasttrackit.ro</strong>
+              <span class="fa-li"><i class="fa fa-folder-open"></i></span>C:/Products/<strong>im-trainer.ro</strong>
               <ol class="fa-ul">
                 <li>
                   <span class="fa-li"><i class="fa fa-html5"></i></span>index.html
                   <pre data-type="shell" class="fs-22">
-fasttrackit.ro is comming soon
+im-trainer.ro is comming soon
                   </pre>
                 </li>
               </ol>
@@ -155,24 +155,24 @@ Include conf/extra/vhosts.d/*.conf
 
       <!-- ===================================================================  -->
       <div id="env-config" class="step slide" data-x="-500" data-y="-900" data-scale="0.5">
-        <h2><i class="fa fa-file-code-o"></i> fasttrackit.ro.conf</h2>
+        <h2><i class="fa fa-file-code-o"></i> im-trainer.ro.conf</h2>
         <div class="folder">
           <ol class="fa-ul">
             <li>
               <span class="fa-li"><i class="fa fa-folder-open"></i></span>C:/xampp/apache/conf/extra/vhosts.d
               <ol class="fa-ul">
                 <li>
-                  <span class="fa-li"><i class="fa fa-file-code-o"></i></span>fasttrackit.ro.conf
+                  <span class="fa-li"><i class="fa fa-file-code-o"></i></span>im-trainer.ro.conf
                   <pre data-type="html" style="font-size: 16px">
-&lt;VirtualHost fasttrackit.ro:80>
+&lt;VirtualHost im-trainer.ro:80>
   ServerAdmin webmaster@dummy-host.example.com
-  ServerName fasttrackit.ro
-  ServerAlias www.fasttrackit.ro
+  ServerName im-trainer.ro
+  ServerAlias www.im-trainer.ro
 
-  ErrorLog logs/fasttrackit.ro.ro-error_log
-  CustomLog logs/fasttrackit.ro-access_log combined_forwarded
+  ErrorLog logs/im-trainer.ro.ro-error_log
+  CustomLog logs/im-trainer.ro-access_log combined_forwarded
 
-  DocumentRoot "C:/Products/fasttrackit.ro"
+  DocumentRoot "C:/Products/im-trainer.ro"
 
   &lt;IfModule mod_deflate.c>
     AddOutputFilterByType DEFLATE text/html
@@ -181,7 +181,7 @@ Include conf/extra/vhosts.d/*.conf
     AddOutputFilterByType DEFLATE application/javascript
   &lt;/IfModule>
 
-  &lt;Directory "C:/Products/fasttrackit.ro">
+  &lt;Directory "C:/Products/im-trainer.ro">
   AllowOverride All
   Require all granted
   &lt;/Directory>
@@ -205,7 +205,7 @@ Include conf/extra/vhosts.d/*.conf
           </li>
           <li>
             <span class="fa-li"><i class="fa fa-check-square-o"></i></span>
-            Navigate to <a href="http://fasttrackit.ro" target="_blank">http://fasttrackit.ro</a>
+            Navigate to <a href="http://im-trainer.ro" target="_blank">http://im-trainer.ro</a>
           </li>
         </ol>
       </div>
@@ -217,7 +217,7 @@ Include conf/extra/vhosts.d/*.conf
         <div class="folder">
           <ol class="fa-ul git-add">
             <li>
-              <span class="fa-li"><i class="fa fa-folder-open"></i></span>C:/Products/<strong>fasttrackit.ro</strong>
+              <span class="fa-li"><i class="fa fa-folder-open"></i></span>C:/Products/<strong>im-trainer.ro</strong>
               <ol class="fa-ul">
                 <li>
                   <span class="fa-li"><i class="fa fa-folder"></i></span>wp-admin
@@ -247,7 +247,7 @@ Include conf/extra/vhosts.d/*.conf
         <ol class="fa-ul">
           <li>
             <span class="fa-li"><i class="fa fa-check-square-o"></i></span>
-            Navigate to <a href="http://fasttrackit.ro" target="_blank">http://fasttrackit.ro</a>
+            Navigate to <a href="http://im-trainer.ro" target="_blank">http://im-trainer.ro</a>
           </li>
           <li>
             <span class="fa-li"><i class="fa fa-square-o"></i></span>follow the instructions from WordPress
@@ -294,6 +294,17 @@ netstat -aon | find /i "listening" | find "80"
           <li>
             <span class="fa-li"><i class="fa fa-square-o"></i></span>
             How to start xampp in MacOS? <i>(-- TODO *--)</i>
+          </li>
+        </ol>
+        <br />
+        <ol class="fa-ul">
+          <li>
+            <span class="fa-li"><i class="fa fa-check-square-o"></i></span>
+            <a href="https://nmatei.github.io/web" target="_blank" title="Web programming resources">📚 https://nmatei.github.io/web</a>
+          </li>
+          <li>
+            <span class="fa-li"><i class="fa fa-square-o"></i></span>
+            <a href="https://im-trainer.github.io/" target="_blank" title="IM Trainer SRL - IT Training &amp; Software Development">💻 IM Trainer</a>
           </li>
         </ol>
       </div>

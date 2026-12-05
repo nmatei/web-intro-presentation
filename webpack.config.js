@@ -96,7 +96,7 @@ module.exports = env => {
           ]
         },
         {
-          test: /\.(png|svg|jpg|jpeg|gif|mp3|ogg|mp4)$/i,
+          test: /\.(png|svg|jpg|jpeg|gif|ico|mp3|ogg|mp4)$/i,
           type: "asset/resource"
         }
       ]
